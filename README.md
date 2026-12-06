@@ -2,7 +2,6 @@
 
 📍 Hyderabad, India  
 📧 arunrajpost@gmail.com  
-📞 +91 7013504015  
 🔗 [LinkedIn](https://www.linkedin.com/in/arun-raj-80a2a0355/) | [GitHub](https://github.com/arunrajpost-ops)
 
 ---
