@@ -2,6 +2,7 @@
 
 📍 Hyderabad, India  
 📧 arunrajpost@gmail.com  
+📞 +91 7013504015  
 🔗 [LinkedIn](https://www.linkedin.com/in/arun-raj-80a2a0355/) | [GitHub](https://github.com/arunrajpost-ops)
 
 ---
@@ -26,7 +27,7 @@ AI & ML Engineering graduate with project experience in computer vision and deep
 
 ## Projects
 
-### NeuroFusion: A Deep Learning Approach for Brain Tumor Classification via CT-MRI Image Fusion
+### [NeuroFusion: A Deep Learning Approach for Brain Tumor Classification via CT-MRI Image Fusion](https://github.com/arunrajpost-ops/Neuro-Fusion-Brain-Tumor-Detector)
 **Tech:** Python, Flask, OpenCV, PyTorch, PyWavelets, VGG-19  
 - Built a CT-MRI image fusion pipeline combining wavelet decomposition with VGG-19 transfer learning for feature-level fusion  
 - Implemented watershed segmentation and HSV-based tissue classification to auto-generate severity scores (Safe / Moderate / Critical)  
@@ -39,7 +40,7 @@ AI & ML Engineering graduate with project experience in computer vision and deep
 - Built a custom gesture recognition system using cosine-similarity matching on normalized hand landmarks  
 - Designed a multithreaded Tkinter GUI for live camera preview and user-defined gesture customization  
 
-### EduCounselor – ML-Based Chatbot for JEE/JoSAA College Prediction
+### [EduCounselor – ML-Based Chatbot for JEE/JoSAA College Prediction](https://github.com/arunrajpost-ops/educouncelor)
 **Tech:** Python, FastAPI, Pandas, Scikit-learn, Random Forest  
 - Designed a FastAPI-based ML chatbot for JEE/JoSAA college and branch prediction  
 - Trained a Random Forest classifier with categorical feature encoding on historical cutoff-rank data  
